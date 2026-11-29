@@ -7,10 +7,10 @@ Campus Pre-loved Marketplace is a space where students can buy and sell their go
 Team:
 
 - Name: Jhon Denielle Icawalo | Github: NielleVlogsYT | Role: Product Owner
-- Name: Chryztel Anzel Cunanan | Github: chryztel12-rgb | Role: QA / Scrum Master
+- Name: Chryztel Anzel Cunanan | Github: chryztel12-rgb | Role:  QA / Scrum Master
 - Name: Pauljohn Adriano | Github: Pauljohn-12 | Role: Front-end developer
-- Name: Kalvin Vishnu Negapatan | Github: vishnaur | Role: Backend Developer/QA
-- Name: John Exequiel Pascual | Github: JIEX-X| Role: Front-end Developer/ Backend Developer
+- Name: Kalvin Vishnu Negapatan | Github: vishnaur | Role:  QA / Scrum Master
+- Name: John Exequiel Pascual | Github: JIEX-X| Role: Backend Developer
 
 ## Setup
 
